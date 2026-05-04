@@ -6,9 +6,29 @@ import './App.css'
 import Card from './Card.jsx';
 
 function App() {
+  const User = {
+     image:"https://picsum.photos/200/300", 
+     pseudo:"Rackham", 
+     email:"Rackham.LeRouge@gmail.com",
+     description:"Pirate légendaire"
+  }
+  const User1 = {
+     image:"https://picsum.photos/200/300", 
+     pseudo:"bob", 
+     email:"bob@gmail.com",
+     description:"Codeur légendaire"
+  }
+  const User2 = {
+     image:"https://picsum.photos/200/300", 
+     pseudo:"Jack", 
+     email:"Jack.@gmail.com",
+     description:"Buveur légendaire"
+  }
   return <>
     <h1>Liste des Utilisateurs</h1>
-    <Card/>
+    <Card image={User.image} pseudo={User.pseudo} email={User.email} description={User.description}/>
+    <Card image={User1.image} pseudo={User1.pseudo} email={User1.email} description={User1.description}/>
+    <Card image={User2.image} pseudo={User2.pseudo} email={User2.email} description={User2.description}/>
   </>
 }
 

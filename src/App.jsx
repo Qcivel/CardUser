@@ -1,7 +1,3 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
 import './App.css'
 import Card from './Card.jsx';
 
@@ -33,7 +29,7 @@ function App() {
     <Card image={User1.image} pseudo={User1.pseudo} email={User1.email} description={User1.description}/>
     <Card image={User2.image} pseudo={User2.pseudo} email={User2.email} description={User2.description}/> */}
    {USER.map(list=>(
-      <Card key={USER.indexOf(list)} image={list.image} pseudo={list.pseudo} email={list.email} description={list.description}/>
+      <Card key={USER.indexOf(list)} image={list.image} pseudo={list.pseudo} email={list.email} description={list.description} onMouseLeave={event=>handleMouseOver(event,className)} onMouseOver={event=>handleMouseLeave(event,className)} />
    ))}
   </>
 }

@@ -16,4 +16,4 @@ function Card({image, pseudo, email, description, onMouseLeave, onMouseOver }){
     </article>
 }
 
-export default  Card
+export default Card
